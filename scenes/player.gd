@@ -12,6 +12,24 @@ func _process(delta):
 	velocity = lerp(velocity, input * max_speed, lerp_weight)
 	
 	move_and_slide()
+	
+	if Input.is_action_just_pressed("show_color_wheel"):
+		if $"../CanvasLayer/ColorWheel".visible == true:
+			$"../CanvasLayer/ColorWheel".visible = false
+		else:
+			$"../CanvasLayer/ColorWheel".visible = true
 
-func _on_area_2d_mouse_entered():
-	print("green entered")
+func _on_yellow_button_pressed():
+	$PlayerSprite.texture.region = Rect2(251,258,196,136)
+
+
+func _on_red_button_pressed():
+	$PlayerSprite.texture.region = Rect2(55,060,170,123)
+
+
+func _on_blue_button_pressed():
+	$PlayerSprite.texture.region = Rect2(40,242,181,115)
+
+
+func _on_green_button_pressed():
+	$PlayerSprite.texture.region = Rect2(284,69,148,119)

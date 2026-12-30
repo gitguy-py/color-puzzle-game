@@ -1,12 +1,6 @@
 [gd_scene format=3 uid="uid://b28wkt5bq2q6c"]
 
 [ext_resource type="Script" uid="uid://ckm3ojfntye2a" path="res://scenes/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://csewofxie538b" path="res://assets/PlayerStates.png" id="2_qhqgy"]
-[ext_resource type="Texture2D" uid="uid://bpalnkhnsvvl6" path="res://assets/color_wheel.png" id="3_dqkch"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_wki7x"]
-atlas = ExtResource("2_qhqgy")
-region = Rect2(251, 258, 196, 136)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bkp3o"]
 size = Vector2(158, 126)
@@ -14,26 +8,5 @@ size = Vector2(158, 126)
 [node name="Player" type="CharacterBody2D" unique_id=1482732676]
 script = ExtResource("1_g2els")
 
-[node name="PlayerSprite" type="Sprite2D" parent="." unique_id=790502835]
-texture = SubResource("AtlasTexture_wki7x")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845031802]
 shape = SubResource("RectangleShape2D_bkp3o")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1028118246]
-
-[node name="TextureRect" type="TextureButton" parent="CanvasLayer" unique_id=1726836633]
-offset_left = -1.0
-offset_top = -1.0
-offset_right = 499.0
-offset_bottom = 499.0
-texture_normal = ExtResource("3_dqkch")
-
-[node name="Area2D" type="Area2D" parent="CanvasLayer" unique_id=640460170]
-position = Vector2(-1, -1)
-
-[node name="CollisionGreen" type="CollisionPolygon2D" parent="CanvasLayer/Area2D" unique_id=1938660463]
-position = Vector2(0, 1)
-polygon = PackedVector2Array(210, 204, 109, 77, 92, 94, 72, 122, 63, 140, 55, 163, 50, 185, 49, 207, 51, 226, 57, 255, 64, 274, 73, 290, 85, 308, 88, 312)
-
-[connection signal="mouse_entered" from="CanvasLayer/Area2D" to="." method="_on_area_2d_mouse_entered"]
