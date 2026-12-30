@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://b28wkt5bq2q6c" path="res://scenes/player.tscn" id="1_o5qli"]
 [ext_resource type="Texture2D" uid="uid://bpalnkhnsvvl6" path="res://assets/color_wheel.png" id="2_0wfyh"]
 [ext_resource type="Texture2D" uid="uid://csewofxie538b" path="res://assets/PlayerStates.png" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cloidul4lrdjh" path="res://scenes/key.tscn" id="5_tefeu"]
+[ext_resource type="PackedScene" uid="uid://chnn32e8eeodo" path="res://scenes/door.tscn" id="6_o6xl0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tbgi4"]
 texture = ExtResource("1_jyhfs")
@@ -149,6 +151,12 @@ collision_layer = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="walls/yellow/StaticBody2D4" unique_id=799062822]
 position = Vector2(358.75, 399)
 shape = SubResource("RectangleShape2D_nmbfl")
+
+[node name="Key" parent="." unique_id=164370461 instance=ExtResource("5_tefeu")]
+position = Vector2(162, 349)
+
+[node name="Door" parent="." unique_id=1363841508 instance=ExtResource("6_o6xl0")]
+position = Vector2(154, 520)
 
 [connection signal="pressed" from="CanvasLayer/ColorWheel/YellowButton" to="Player" method="_on_yellow_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/ColorWheel/RedButton" to="Player" method="_on_red_button_pressed"]

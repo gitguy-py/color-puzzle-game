@@ -6,7 +6,7 @@
 size = Vector2(158, 126)
 
 [node name="Player" type="CharacterBody2D" unique_id=1482732676]
-collision_mask = 30
+collision_mask = 14
 script = ExtResource("1_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845031802]
