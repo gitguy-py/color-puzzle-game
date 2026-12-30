@@ -40,6 +40,7 @@ tile_set = SubResource("TileSet_bkp3o")
 
 [node name="Player" parent="." unique_id=1482732676 instance=ExtResource("1_o5qli")]
 position = Vector2(159, 155)
+color_changes = 5
 
 [node name="PlayerSprite" type="Sprite2D" parent="Player" unique_id=1323784306]
 texture = SubResource("AtlasTexture_jyhfs")
@@ -58,35 +59,58 @@ metadata/_edit_use_anchors_ = true
 
 [node name="YellowButton" type="TextureButton" parent="CanvasLayer/ColorWheel" unique_id=1200739290]
 layout_mode = 0
-offset_left = 191.0
-offset_top = 182.0
-offset_right = 299.3731
-offset_bottom = 290.3731
+anchor_left = 0.51206434
+anchor_top = 0.48793566
+anchor_right = 0.51206434
+anchor_bottom = 0.8988276
+offset_right = 108.37311
+offset_bottom = -44.889587
 rotation = 0.7853982
+metadata/_edit_use_anchors_ = true
 
 [node name="RedButton" type="TextureButton" parent="CanvasLayer/ColorWheel" unique_id=647942141]
 layout_mode = 0
-offset_left = 195.00002
-offset_top = 23.000015
-offset_right = 303.3731
-offset_bottom = 131.37312
+anchor_left = 0.5227882
+anchor_top = 0.061662238
+anchor_right = 0.5227882
+anchor_bottom = 0.47255418
+offset_right = 108.37309
+offset_bottom = -44.889587
 rotation = 0.7853982
+metadata/_edit_use_anchors_ = true
 
 [node name="BlueButton" type="TextureButton" parent="CanvasLayer/ColorWheel" unique_id=532570187]
 layout_mode = 0
-offset_left = 269.0
-offset_top = 104.00001
-offset_right = 377.3731
-offset_bottom = 212.37311
+anchor_left = 0.7211796
+anchor_top = 0.2788204
+anchor_right = 0.7211796
+anchor_bottom = 0.6897124
+offset_right = 108.37311
+offset_bottom = -44.889618
 rotation = 0.7853982
+metadata/_edit_use_anchors_ = true
 
 [node name="GreenButton" type="TextureButton" parent="CanvasLayer/ColorWheel" unique_id=108188118]
 layout_mode = 0
-offset_left = 112.0
-offset_top = 100.000015
-offset_right = 220.37311
-offset_bottom = 208.37311
+anchor_left = 0.30026808
+anchor_top = 0.26809657
+anchor_right = 0.3002681
+anchor_bottom = 0.6789885
+offset_right = 108.3731
+offset_bottom = -44.889603
 rotation = 0.7853982
+metadata/_edit_use_anchors_ = true
+
+[node name="ChangesLabel" type="Label" parent="CanvasLayer/ColorWheel" unique_id=406051275]
+unique_name_in_owner = true
+layout_mode = 0
+anchor_left = 0.20375335
+anchor_top = -0.14745308
+anchor_right = 0.80697054
+anchor_bottom = -0.04021448
+theme_override_font_sizes/font_size = 29
+text = "Changes Left : 5"
+metadata/_edit_use_anchors_ = true
 
 [node name="walls" type="Node2D" parent="." unique_id=1698699260]
 
