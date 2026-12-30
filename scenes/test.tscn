@@ -1,3 +1,9 @@
 [gd_scene format=3 uid="uid://bw6ygq52nplid"]
 
+[ext_resource type="Texture2D" uid="uid://brqpjgld7sr5" path="res://icon.svg" id="1_errlg"]
+
 [node name="test" type="Node2D" unique_id=623411075]
+modulate = Color(1, 0, 1, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1762454166]
+texture = ExtResource("1_errlg")
