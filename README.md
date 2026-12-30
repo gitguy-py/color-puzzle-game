@@ -17,4 +17,5 @@ no ai used
 
 the game is playable in tha web page of itch.io
 
+(this screenshot isnt updated and i dont have access to my pc rn sorry)
 <img width="1144" height="644" alt="image" src="https://github.com/user-attachments/assets/dcaf463c-4559-40e9-a264-66dfbae7acac" />
