@@ -21,15 +21,33 @@ func _process(delta):
 
 func _on_yellow_button_pressed():
 	$PlayerSprite.texture.region = Rect2(251,258,196,136)
+	for color in $"../walls".get_children():
+		if color.name == "yellow":
+			color.process_mode = Node.PROCESS_MODE_DISABLED
+			return
+		color.process_mode = Node.PROCESS_MODE_INHERIT
 
 
 func _on_red_button_pressed():
 	$PlayerSprite.texture.region = Rect2(55,060,170,123)
-
+	for color in $"../walls".get_children():
+		if color.name == "red":
+			color.process_mode = Node.PROCESS_MODE_DISABLED
+			return
+		color.process_mode = Node.PROCESS_MODE_INHERIT
 
 func _on_blue_button_pressed():
 	$PlayerSprite.texture.region = Rect2(40,242,181,115)
-
+	for color in $"../walls".get_children():
+		if color.name == "blue":
+			color.process_mode = Node.PROCESS_MODE_DISABLED
+			return
+		color.process_mode = Node.PROCESS_MODE_INHERIT
 
 func _on_green_button_pressed():
 	$PlayerSprite.texture.region = Rect2(284,69,148,119)
+	for color in $"../walls".get_children():
+		if color.name == "green":
+			color.process_mode = Node.PROCESS_MODE_DISABLED
+			return
+		color.process_mode = Node.PROCESS_MODE_INHERIT
