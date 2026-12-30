@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bsivrlpsxl3p0"]
+
+[ext_resource type="Script" uid="uid://cu4fpidliwy7q" path="res://scenes/win_zone.gd" id="1_r87n5"]
+[ext_resource type="Texture2D" uid="uid://b1x1jq0qjxq5e" path="res://assets/flag.png" id="2_rjk57"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bkp3o"]
+size = Vector2(98, 128)
+
+[node name="WinZone" type="Area2D" unique_id=1220830497]
+collision_layer = 4
+script = ExtResource("1_r87n5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=60742556]
+scale = Vector2(2.032228, 2.032228)
+texture = ExtResource("2_rjk57")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=610438715]
+shape = SubResource("RectangleShape2D_bkp3o")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
