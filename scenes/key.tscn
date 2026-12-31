@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://cloidul4lrdjh"]
 
 [ext_resource type="Script" uid="uid://1g2sfw03crdj" path="res://scenes/key.gd" id="1_fttkb"]
-[ext_resource type="Texture2D" uid="uid://brqpjgld7sr5" path="res://icon.svg" id="2_wy8tx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bkp3o"]
-size = Vector2(60, 60)
+size = Vector2(120, 60)
 
 [node name="Key" type="Area2D" unique_id=164370461]
 collision_layer = 8
@@ -12,9 +11,5 @@ script = ExtResource("1_fttkb")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=912806883]
 shape = SubResource("RectangleShape2D_bkp3o")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1278383384]
-scale = Vector2(0.453125, 0.453125)
-texture = ExtResource("2_wy8tx")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

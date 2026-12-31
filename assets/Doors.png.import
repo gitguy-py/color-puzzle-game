@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hp44xlavlipl"
-path="res://.godot/imported/walls.png-48f7469b757eaad7a2e6af693f5f4f9b.ctex"
+uid="uid://cpkpsxk12p71u"
+path="res://.godot/imported/Doors.png-5c559f3b43bc52df68906a4b510ba691.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/walls.png"
-dest_files=["res://.godot/imported/walls.png-48f7469b757eaad7a2e6af693f5f4f9b.ctex"]
+source_file="res://assets/Doors.png"
+dest_files=["res://.godot/imported/Doors.png-5c559f3b43bc52df68906a4b510ba691.ctex"]
 
 [params]
 
