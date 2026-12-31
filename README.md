@@ -11,8 +11,6 @@ E to show/hide the color wheel
 
 Click a color on the color wheel to change the player's color
 
-Known bug: When you start the game you are blue but you can't go through blue walls, you have to select a color on the wheel before it works
-
 no ai used
 
 the game is playable in tha web page of itch.io
