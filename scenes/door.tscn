@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://chnn32e8eeodo"]
 
 [ext_resource type="Script" uid="uid://bg7vmldmarxyg" path="res://scenes/door.gd" id="1_uvdjg"]
-[ext_resource type="Texture2D" uid="uid://brqpjgld7sr5" path="res://icon.svg" id="2_83dcw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5f452"]
 size = Vector2(128, 130)
@@ -10,9 +9,6 @@ size = Vector2(128, 130)
 collision_layer = 2
 script = ExtResource("1_uvdjg")
 door_index = 1
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1286526857]
-texture = ExtResource("2_83dcw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1691687902]
 shape = SubResource("RectangleShape2D_5f452")

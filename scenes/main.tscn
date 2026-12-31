@@ -5,9 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://bpalnkhnsvvl6" path="res://assets/color_wheel.png" id="2_0wfyh"]
 [ext_resource type="Texture2D" uid="uid://csewofxie538b" path="res://assets/PlayerStates.png" id="2_sugp2"]
 [ext_resource type="PackedScene" uid="uid://cloidul4lrdjh" path="res://scenes/key.tscn" id="5_tefeu"]
+[ext_resource type="Texture2D" uid="uid://d27em1bomenyv" path="res://assets/Keys.png" id="6_choun"]
 [ext_resource type="PackedScene" uid="uid://chnn32e8eeodo" path="res://scenes/door.tscn" id="6_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://bsivrlpsxl3p0" path="res://scenes/win_zone.tscn" id="7_o6xl0"]
-[ext_resource type="Texture2D" uid="uid://brqpjgld7sr5" path="res://icon.svg" id="8_tipki"]
+[ext_resource type="Texture2D" uid="uid://cpkpsxk12p71u" path="res://assets/Doors.png" id="8_ya4ey"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_85g3d"]
 texture = ExtResource("1_tipki")
@@ -57,33 +58,44 @@ sources/1 = SubResource("TileSetAtlasSource_85g3d")
 atlas = ExtResource("2_sugp2")
 region = Rect2(40, 242, 181, 115)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bkp3o"]
-size = Vector2(81.5, 161.5)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_choun"]
+size = Vector2(141.75, 616.75)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_l4wpc"]
-size = Vector2(81.5, 162.5)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ya4ey"]
+size = Vector2(751.875, 133.375)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_7olc6"]
-size = Vector2(81, 169)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eb6dy"]
+size = Vector2(146.75, 609.25)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_nmbfl"]
-size = Vector2(80.5, 162)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_trceg"]
+size = Vector2(735.375, 145.625)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vrpp"]
-size = Vector2(316, 55)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a8y0u"]
+size = Vector2(315.5, 287.5)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tipki"]
-size = Vector2(74, 226)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jkv2x"]
+size = Vector2(86.25, 1095)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jbj1t"]
+size = Vector2(944.125, 66.5)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bkp3o"]
+atlas = ExtResource("6_choun")
+region = Rect2(0, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
+atlas = ExtResource("8_ya4ey")
+region = Rect2(0, 0, 32, 32)
 
 [node name="Main" type="Node2D" unique_id=1351607938]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=782689414]
 scale = Vector2(4.995, 4.995)
-tile_map_data = PackedByteArray("AAAIAAEAAQABAAAAAAAIAAIAAQABAAIAAAAEAAEAAQAEAAAAAAAEAAIAAQAEAAIAAAALAAIAAQABAAUAAAALAAEAAQABAAMAAAAEAAcAAQAEAAMAAAAEAAgAAQAEAAUAAAAIAAcAAQABAAMAAAAIAAgAAQABAAUAAAA=")
+tile_map_data = PackedByteArray("AAAIAAEAAQAEAAAAAAAIAAIAAQAEAAIAAAAEAAEAAQABAAAAAAAEAAIAAQABAAIAAAALAAIAAQABAAUAAAALAAEAAQABAAMAAAAEAAcAAQAEAAMAAAAEAAgAAQAEAAUAAAAIAAcAAQABAAMAAAAIAAgAAQABAAUAAAAgAAMAAQADAAAAAAAgAAQAAQADAAEAAAAgAAUAAQADAAEAAAAgAAYAAQADAAEAAAAgAAcAAQADAAEAAAAgAAgAAQADAAEAAAAgAAkAAQADAAEAAAAgAAoAAQADAAIAAAAhAAMAAQAEAAAAAAAhAAQAAQAEAAEAAAAhAAUAAQAFAAEAAAAhAAYAAQAFAAEAAAAhAAcAAQAFAAEAAAAhAAgAAQAFAAEAAAAhAAkAAQAEAAEAAAAhAAoAAQAEAAIAAAAiAAMAAQAEAAAAAAAiAAQAAQAEAAIAAAAiAAkAAQAEAAAAAAAiAAoAAQAEAAIAAAAjAAMAAQAEAAAAAAAjAAQAAQAEAAIAAAAjAAkAAQAEAAAAAAAjAAoAAQAEAAIAAAAkAAMAAQAEAAAAAAAkAAQAAQAEAAIAAAAkAAkAAQAEAAAAAAAkAAoAAQAEAAIAAAAlAAMAAQAEAAAAAAAlAAQAAQAEAAIAAAAlAAkAAQAEAAAAAAAlAAoAAQAEAAIAAAAmAAMAAQAEAAAAAAAmAAQAAQAEAAIAAAAmAAkAAQAEAAAAAAAmAAoAAQAEAAIAAAAnAAMAAQAEAAAAAAAnAAQAAQAEAAIAAAAnAAkAAQAEAAAAAAAnAAoAAQAEAAIAAAAoAAMAAQAEAAAAAAAoAAQAAQAEAAEAAAAoAAUAAQADAAEAAAAoAAYAAQADAAEAAAAoAAcAAQADAAEAAAAoAAgAAQADAAEAAAAoAAkAAQAEAAEAAAAoAAoAAQAEAAIAAAApAAMAAQAFAAAAAAApAAQAAQAFAAEAAAApAAUAAQAFAAEAAAApAAYAAQAFAAEAAAApAAcAAQAFAAEAAAApAAgAAQAFAAEAAAApAAkAAQAFAAEAAAApAAoAAQAFAAIAAAAzAAMAAQABAAAAAAAzAAQAAQABAAEAAAAzAAUAAQACAAEAAAAzAAYAAQACAAEAAAAzAAcAAQACAAEAAAAzAAgAAQACAAEAAAAzAAkAAQABAAEAAAAzAAoAAQABAAIAAAA0AAMAAQABAAAAAAA0AAQAAQABAAIAAAA0AAkAAQABAAAAAAA0AAoAAQABAAIAAAA1AAMAAQABAAAAAAA1AAQAAQABAAIAAAA1AAkAAQABAAAAAAA1AAoAAQABAAIAAAA2AAMAAQABAAAAAAA2AAQAAQABAAIAAAA2AAkAAQABAAAAAAA2AAoAAQABAAIAAAA3AAMAAQABAAAAAAA3AAQAAQABAAIAAAA3AAkAAQABAAAAAAA3AAoAAQABAAIAAAA4AAMAAQABAAAAAAA4AAQAAQABAAIAAAA4AAkAAQABAAAAAAA4AAoAAQABAAIAAAA5AAMAAQABAAAAAAA5AAQAAQABAAIAAAA5AAkAAQABAAAAAAA5AAoAAQABAAIAAAA6AAMAAQABAAAAAAA6AAQAAQABAAEAAAA6AAkAAQABAAEAAAA6AAoAAQABAAIAAAA7AAMAAQACAAAAAAA7AAQAAQACAAEAAAA7AAUAAQACAAEAAAA7AAYAAQACAAEAAAA7AAcAAQACAAEAAAA7AAgAAQACAAEAAAA7AAkAAQACAAEAAAA7AAoAAQACAAIAAAAyAAMAAQAAAAAAAAAyAAQAAQAAAAEAAAAyAAUAAQAAAAEAAAAyAAYAAQAAAAEAAAAyAAcAAQAAAAEAAAAyAAgAAQAAAAEAAAAyAAkAAQAAAAEAAAAyAAoAAQAAAAIAAAA6AAUAAQAAAAEAAAA6AAYAAQAAAAEAAAA6AAcAAQAAAAEAAAA6AAgAAQAAAAEAAAAxAP7/AQADAAMAAAAxAP//AQADAAQAAAAxAAAAAQADAAQAAAAxAAEAAQADAAQAAAAxAAIAAQADAAQAAAAxAAMAAQADAAQAAAAxAAQAAQADAAQAAAAxAAUAAQADAAQAAAAxAAYAAQADAAQAAAAxAAcAAQADAAQAAAAxAAgAAQADAAQAAAAxAAkAAQADAAQAAAAxAAoAAQADAAQAAAAxAAsAAQADAAUAAAAzAAsAAQAEAAUAAAA0AAsAAQAEAAUAAAA1AAsAAQAEAAUAAAA2AAsAAQAEAAUAAAA3AAsAAQAEAAUAAAA4AAsAAQAEAAUAAAA5AAsAAQAEAAUAAAA6AAsAAQAEAAUAAAA7AAsAAQAEAAUAAAA8AAsAAQAFAAUAAAA8AAoAAQAFAAQAAAA8AAkAAQAFAAQAAAA8AAgAAQAFAAQAAAA8AAcAAQAFAAQAAAA8AAYAAQAFAAQAAAA8AAUAAQAFAAQAAAA8AAQAAQAFAAQAAAA8AAMAAQAFAAQAAAA8AAIAAQAFAAQAAAA8AAEAAQAFAAQAAAA8AAAAAQAFAAQAAAA8AP//AQAFAAQAAAA8AP7/AQAFAAMAAAAyAAsAAQAEAAUAAAAyAP7/AQAEAAMAAAAzAP7/AQAEAAMAAAA0AP7/AQAEAAMAAAA1AP7/AQAEAAMAAAA2AP7/AQAEAAMAAAA3AP7/AQAEAAMAAAA4AP7/AQAEAAMAAAA5AP7/AQAEAAMAAAA6AP7/AQAEAAMAAAA7AP7/AQAEAAMAAAAmAP7/AQAAAAMAAAAmAP//AQAAAAQAAAAmAAAAAQAAAAQAAAAmAAEAAQAAAAUAAAAnAP7/AQABAAMAAAAnAP//AQABAAQAAAAnAAAAAQABAAQAAAAnAAEAAQABAAUAAAAoAP7/AQABAAMAAAAoAP//AQABAAQAAAAoAAAAAQABAAQAAAAoAAEAAQABAAUAAAApAP7/AQACAAMAAAApAP//AQACAAQAAAApAAAAAQACAAQAAAApAAEAAQACAAUAAAA=")
 tile_set = SubResource("TileSet_bkp3o")
 
 [node name="Player" parent="." unique_id=1482732676 instance=ExtResource("1_o5qli")]
-position = Vector2(-278, 219)
+position = Vector2(2957, 566)
 color_changes = 5
 
 [node name="PlayerSprite" type="Sprite2D" parent="Player" unique_id=1323784306]
@@ -92,6 +104,7 @@ texture = SubResource("AtlasTexture_jyhfs")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2090903038]
 
 [node name="ColorWheel" type="TextureRect" parent="CanvasLayer" unique_id=1761829894]
+visible = false
 texture_filter = 1
 anchors_preset = -1
 anchor_left = 0.6631944
@@ -163,86 +176,101 @@ metadata/_edit_use_anchors_ = true
 [node name="StaticBody2D" type="StaticBody2D" parent="walls/red" unique_id=943987692]
 collision_layer = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/red/StaticBody2D" unique_id=2125652667]
-position = Vector2(359.25, 159.25)
-shape = SubResource("RectangleShape2D_bkp3o")
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="walls/red/StaticBody2D" unique_id=567961176]
+position = Vector2(4074.125, 558.625)
+shape = SubResource("RectangleShape2D_choun")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="walls/red/StaticBody2D" unique_id=1377144724]
+position = Vector2(4709, 559)
+shape = SubResource("RectangleShape2D_choun")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="walls/red/StaticBody2D" unique_id=911767971]
+position = Vector2(4403.9375, 800.6875)
+shape = SubResource("RectangleShape2D_ya4ey")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="walls/red/StaticBody2D" unique_id=1348296972]
+position = Vector2(4396, 324)
+shape = SubResource("RectangleShape2D_ya4ey")
 
 [node name="green" type="Node2D" parent="walls" unique_id=270945288]
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="walls/green" unique_id=76203160]
 collision_layer = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/green/StaticBody2D2" unique_id=78197186]
-position = Vector2(680.25, 159.75)
-shape = SubResource("RectangleShape2D_l4wpc")
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="walls/green/StaticBody2D2" unique_id=147114665]
+position = Vector2(2642.625, 562.375)
+shape = SubResource("RectangleShape2D_eb6dy")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="walls/green/StaticBody2D2" unique_id=361564206]
+position = Vector2(3278, 562)
+shape = SubResource("RectangleShape2D_eb6dy")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="walls/green/StaticBody2D2" unique_id=1606081560]
+position = Vector2(2979.6875, 797.8125)
+shape = SubResource("RectangleShape2D_trceg")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="walls/green/StaticBody2D2" unique_id=673923859]
+position = Vector2(2963, 330)
+shape = SubResource("RectangleShape2D_trceg")
 
 [node name="blue" type="Node2D" parent="walls" unique_id=1842593913]
 
 [node name="StaticBody2D3" type="StaticBody2D" parent="walls/blue" unique_id=776623491]
 collision_layer = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/blue/StaticBody2D3" unique_id=1202341086]
-position = Vector2(676, 635)
-shape = SubResource("RectangleShape2D_7olc6")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="walls/blue/StaticBody2D3" unique_id=122330281]
-position = Vector2(923, 153)
-shape = SubResource("RectangleShape2D_7olc6")
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="walls/blue/StaticBody2D3" unique_id=365966095]
+position = Vector2(3199, 2)
+shape = SubResource("RectangleShape2D_a8y0u")
 
 [node name="yellow" type="Node2D" parent="walls" unique_id=624788992]
 
 [node name="StaticBody2D4" type="StaticBody2D" parent="walls/yellow" unique_id=329396415]
 collision_layer = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/yellow/StaticBody2D4" unique_id=799062822]
-position = Vector2(359, 639)
-shape = SubResource("RectangleShape2D_nmbfl")
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="walls/yellow/StaticBody2D4" unique_id=1872265819]
+position = Vector2(3966.875, 399.5)
+shape = SubResource("RectangleShape2D_jkv2x")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="walls/yellow/StaticBody2D4" unique_id=1734922755]
+position = Vector2(4823, 400)
+shape = SubResource("RectangleShape2D_jkv2x")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="walls/yellow/StaticBody2D4" unique_id=1823716086]
+position = Vector2(4394.0625, 914.25)
+shape = SubResource("RectangleShape2D_jbj1t")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="walls/yellow/StaticBody2D4" unique_id=387580144]
+position = Vector2(4390, -118)
+shape = SubResource("RectangleShape2D_jbj1t")
 
 [node name="permanant" type="Node2D" parent="walls" unique_id=769023882]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="walls/permanant" unique_id=323347574]
 collision_layer = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="walls/permanant/StaticBody2D" unique_id=1002998655]
-position = Vector2(939, 270.5)
-shape = SubResource("RectangleShape2D_1vrpp")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="walls/permanant/StaticBody2D" unique_id=777869274]
-position = Vector2(963, 42)
-shape = SubResource("RectangleShape2D_1vrpp")
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="walls/permanant/StaticBody2D" unique_id=1256223067]
-position = Vector2(1149, 159)
-shape = SubResource("RectangleShape2D_tipki")
+[node name="WinZone" parent="." unique_id=1220830497 instance=ExtResource("7_o6xl0")]
+position = Vector2(4394, 545)
 
 [node name="Key" parent="." unique_id=164370461 instance=ExtResource("5_tefeu")]
-position = Vector2(492, 170)
+position = Vector2(3196, 0)
 key_index = 1
 
-[node name="Door" parent="." unique_id=1363841508 instance=ExtResource("6_o6xl0")]
-position = Vector2(917, 154)
+[node name="KeySprite" type="Sprite2D" parent="Key" unique_id=588802695]
+position = Vector2(-5, 3.0517578e-05)
+scale = Vector2(3.75, 3.75)
+texture = SubResource("AtlasTexture_bkp3o")
 
-[node name="WinZone" parent="." unique_id=1220830497 instance=ExtResource("7_o6xl0")]
-position = Vector2(1048, 156)
+[node name="Door" parent="." unique_id=1363841508 instance=ExtResource("6_o6xl0")]
+position = Vector2(4395, 544)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Door" unique_id=1705659789]
+position = Vector2(1, 4)
+scale = Vector2(4, 4)
+texture = SubResource("AtlasTexture_eb6dy")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1702336875]
-position = Vector2(578, 327)
+position = Vector2(3749, 525)
 zoom = Vector2(0.445, 0.445)
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1715540617]
-position = Vector2(945, 270.00003)
-scale = Vector2(2.4765627, 0.515625)
-texture = ExtResource("8_tipki")
-
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=500110504]
-position = Vector2(1151, 158)
-scale = Vector2(0.6015628, 1.773437)
-texture = ExtResource("8_tipki")
-
-[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=753827699]
-position = Vector2(986.9999, 46.999996)
-scale = Vector2(2.734375, 0.53515595)
-texture = ExtResource("8_tipki")
 
 [connection signal="pressed" from="CanvasLayer/ColorWheel/YellowButton" to="Player" method="_on_yellow_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/ColorWheel/RedButton" to="Player" method="_on_red_button_pressed"]
